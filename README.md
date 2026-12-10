@@ -3,7 +3,7 @@
 Use cases from biopharma and consumer care: three Google Colab demos from a talk.
 
 I built this talk for the Faculty Development Programme and Workshop on **Artificial Intelligence in Chemistry**, organised by the Department of Chemistry, CHRIST (Deemed to be University), Bangalore, 7–11 December 2026 (online).
-[Read the LinkedIn post about the programme](https://lnkd.in/p/dmDqazV3).
+LinkedIn posts about the programme: [post 1](https://lnkd.in/p/dmDqazV3) · [post 2](https://lnkd.in/p/dvBszT4v).
 
 Speaker: Remya Ann Mathews K, Aganitha.
 
