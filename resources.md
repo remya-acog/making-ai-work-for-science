@@ -2,7 +2,7 @@
 
 ## Free courses and tutorials
 
-- RCSB PDB and MolSSI, docking with Python: [course page](https://pdb101.rcsb.org/news/67d9853eaddf75595bd158f7) · [notebooks](https://github.com/MolSSI-Education/iqb-2025/blob/main/README.md)
+- Python For Cheminformatics-Driven Molecular Docking: [course page](https://pdb101.rcsb.org/news/67d9853eaddf75595bd158f7) · [notebooks](https://github.com/MolSSI-Education/iqb-2025/blob/main/README.md)
 - MLChem, UW–Madison: [website](https://xuhuihuang.github.io/mlchem/) · [GitHub](https://github.com/xuhuihuang/mlchem)
 - AI for Chemistry Bootcamp, Caltech: [website](https://julschleinitz.github.io/ai4chemistry-bootcamp/) · [tutorials](https://julschleinitz.github.io/ai4chemistry-bootcamp/tutorials/)
 - DeepChem: [tutorials](https://deepchem.io/tutorials/) · [GitHub](https://github.com/deepchem/deepchem)
