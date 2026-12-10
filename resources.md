@@ -8,6 +8,10 @@
 - DeepChem: [tutorials](https://deepchem.io/tutorials/) · [GitHub](https://github.com/deepchem/deepchem)
 - MolSSI Education: [resources](https://education.molssi.org/resources.html)
 
+## Curated dataset lists
+
+- [Awesome materials and chemistry datasets](https://github.com/blaiszik/awesome-matchem-datasets): a community list of datasets for materials science and chemistry
+
 ## Datasets and databases
 
 Public does not mean free to reuse. Check the licence of each dataset and record before commercial use.
